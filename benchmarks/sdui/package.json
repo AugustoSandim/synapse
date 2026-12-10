@@ -1,0 +1,24 @@
+{
+  "name": "@synapse/bench-sdui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./generator": "./generator.ts"
+  },
+  "typesVersions": {
+    "*": {
+      "generator": ["./generator.ts"]
+    }
+  },
+  "scripts": {
+    "bench": "tsx run.ts",
+    "test:gen": "tsx -e \"import { generateSDUITree } from './generator.ts'; console.log(generateSDUITree({ targetNodes: 50, faultRate: 0.05 }).meta)\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "playwright": "^1.49.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

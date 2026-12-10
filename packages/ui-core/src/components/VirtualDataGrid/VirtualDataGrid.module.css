@@ -1,0 +1,65 @@
+.viewport {
+  position: relative;
+  overflow-y: auto;
+  overflow-x: auto;
+  border: 1px solid var(--color-surface-border, #2a2a2a);
+  background-color: var(--color-surface-card, #181818);
+  border-radius: 6px;
+  contain: strict; /* Isola layout, pintura e tamanho para máxima performance de GPU */
+  scrollbar-width: thin;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  background-color: var(--color-surface-background, #0a0a0a);
+  border-bottom: 2px solid var(--color-surface-border, #2a2a2a);
+  z-index: 2;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--color-text-muted, #8c8c8c);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.headerCell {
+  padding: 10px 16px;
+  box-sizing: border-box;
+  user-select: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.scrollPhantom {
+  position: relative;
+  width: 100%;
+}
+
+.row {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--color-surface-border, #2a2a2a);
+  box-sizing: border-box;
+  will-change: transform;
+}
+
+.row:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.cell {
+  padding: 8px 16px;
+  box-sizing: border-box;
+  font-size: 13px;
+  color: var(--color-text-primary, #ffffff);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-variant-numeric: tabular-nums; /* Alinhamento tabular para dados numéricos */
+}

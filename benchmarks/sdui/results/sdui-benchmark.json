@@ -1,0 +1,1658 @@
+[
+  {
+    "size": 50,
+    "faultRate": 0,
+    "variant": "baseline",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 2.5,
+      "max": 28.7,
+      "mean": 11.72,
+      "median": 3.5,
+      "p95": 24.96,
+      "p99": 27.63,
+      "stdDev": 10.5
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 2.5,
+      "max": 28.7,
+      "mean": 11.72,
+      "median": 3.5,
+      "p95": 24.96,
+      "p99": 27.63,
+      "stdDev": 10.5
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 3.18,
+      "max": 3.22,
+      "mean": 3.19,
+      "median": 3.19,
+      "p95": 3.21,
+      "p99": 3.22,
+      "stdDev": 0.01
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 50,
+    "faultRate": 0,
+    "variant": "zod",
+    "parseMs": {
+      "count": 30,
+      "min": 8.4,
+      "max": 11.5,
+      "mean": 9.75,
+      "median": 9.7,
+      "p95": 10.4,
+      "p99": 11.18,
+      "stdDev": 0.57
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 3.3,
+      "max": 25.8,
+      "mean": 21.96,
+      "median": 24,
+      "p95": 25.61,
+      "p99": 25.77,
+      "stdDev": 6.28
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 11.9,
+      "max": 36.4,
+      "mean": 31.7,
+      "median": 33.95,
+      "p95": 35.96,
+      "p99": 36.31,
+      "stdDev": 6.51
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 3.65,
+      "max": 3.71,
+      "mean": 3.68,
+      "median": 3.68,
+      "p95": 3.71,
+      "p99": 3.71,
+      "stdDev": 0.02
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 50,
+    "faultRate": 0,
+    "variant": "boundary",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 3.2,
+      "max": 28.3,
+      "mean": 12.7,
+      "median": 4.35,
+      "p95": 25.38,
+      "p99": 27.52,
+      "stdDev": 10.29
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 3.2,
+      "max": 28.3,
+      "mean": 12.7,
+      "median": 4.35,
+      "p95": 25.38,
+      "p99": 27.52,
+      "stdDev": 10.29
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 3.21,
+      "max": 3.25,
+      "mean": 3.22,
+      "median": 3.22,
+      "p95": 3.24,
+      "p99": 3.25,
+      "stdDev": 0.01
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 50,
+    "faultRate": 0,
+    "variant": "full",
+    "parseMs": {
+      "count": 30,
+      "min": 8,
+      "max": 10.4,
+      "mean": 9.36,
+      "median": 9.4,
+      "p95": 10.3,
+      "p99": 10.37,
+      "stdDev": 0.62
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 3.6,
+      "max": 26.6,
+      "mean": 22.46,
+      "median": 23.4,
+      "p95": 25.9,
+      "p99": 26.54,
+      "stdDev": 5.11
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 12.9,
+      "max": 36.7,
+      "mean": 31.82,
+      "median": 32.8,
+      "p95": 35.98,
+      "p99": 36.56,
+      "stdDev": 5.28
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 3.69,
+      "max": 3.74,
+      "mean": 3.71,
+      "median": 3.71,
+      "p95": 3.73,
+      "p99": 3.74,
+      "stdDev": 0.01
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 50,
+    "faultRate": 0.05,
+    "variant": "baseline",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8.3,
+      "max": 12.6,
+      "mean": 9.64,
+      "median": 9.5,
+      "p95": 11.01,
+      "p99": 12.17,
+      "stdDev": 0.94
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 8.3,
+      "max": 12.6,
+      "mean": 9.64,
+      "median": 9.5,
+      "p95": 11.01,
+      "p99": 12.17,
+      "stdDev": 0.94
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 4.41,
+      "max": 4.47,
+      "mean": 4.43,
+      "median": 4.43,
+      "p95": 4.46,
+      "p99": 4.47,
+      "stdDev": 0.02
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 50,
+    "faultRate": 0.05,
+    "variant": "zod",
+    "parseMs": {
+      "count": 30,
+      "min": 1.7,
+      "max": 3.7,
+      "mean": 2.76,
+      "median": 2.75,
+      "p95": 3.6,
+      "p99": 3.67,
+      "stdDev": 0.43
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8,
+      "max": 10.1,
+      "mean": 9.21,
+      "median": 9.3,
+      "p95": 9.96,
+      "p99": 10.07,
+      "stdDev": 0.57
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 10.9,
+      "max": 12.7,
+      "mean": 11.97,
+      "median": 12,
+      "p95": 12.6,
+      "p99": 12.67,
+      "stdDev": 0.48
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 4.78,
+      "max": 4.86,
+      "mean": 4.81,
+      "median": 4.81,
+      "p95": 4.85,
+      "p99": 4.86,
+      "stdDev": 0.02
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 50,
+    "faultRate": 0.05,
+    "variant": "boundary",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 36,
+      "max": 42,
+      "mean": 37.96,
+      "median": 37.65,
+      "p95": 40.67,
+      "p99": 41.65,
+      "stdDev": 1.36
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 36,
+      "max": 42,
+      "mean": 37.96,
+      "median": 37.65,
+      "p95": 40.67,
+      "p99": 41.65,
+      "stdDev": 1.36
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 3.82,
+      "max": 3.86,
+      "mean": 3.84,
+      "median": 3.84,
+      "p95": 3.86,
+      "p99": 3.86,
+      "stdDev": 0.01
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 50,
+    "faultRate": 0.05,
+    "variant": "full",
+    "parseMs": {
+      "count": 30,
+      "min": 1.7,
+      "max": 3.4,
+      "mean": 2.45,
+      "median": 2.45,
+      "p95": 2.95,
+      "p99": 3.28,
+      "stdDev": 0.36
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 36,
+      "max": 43.2,
+      "mean": 38.27,
+      "median": 37.85,
+      "p95": 42.86,
+      "p99": 43.11,
+      "stdDev": 1.77
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 38.5,
+      "max": 46.2,
+      "mean": 40.72,
+      "median": 40.3,
+      "p95": 45.67,
+      "p99": 46.08,
+      "stdDev": 1.91
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 4.32,
+      "max": 4.39,
+      "mean": 4.37,
+      "median": 4.37,
+      "p95": 4.39,
+      "p99": 4.39,
+      "stdDev": 0.01
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 50,
+    "faultRate": 0.2,
+    "variant": "baseline",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8.1,
+      "max": 11.5,
+      "mean": 8.87,
+      "median": 8.6,
+      "p95": 10.11,
+      "p99": 11.12,
+      "stdDev": 0.72
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 8.1,
+      "max": 11.5,
+      "mean": 8.87,
+      "median": 8.6,
+      "p95": 10.11,
+      "p99": 11.12,
+      "stdDev": 0.72
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 4.39,
+      "max": 4.44,
+      "mean": 4.41,
+      "median": 4.41,
+      "p95": 4.43,
+      "p99": 4.44,
+      "stdDev": 0.01
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 50,
+    "faultRate": 0.2,
+    "variant": "zod",
+    "parseMs": {
+      "count": 30,
+      "min": 2.2,
+      "max": 3.3,
+      "mean": 2.65,
+      "median": 2.6,
+      "p95": 3.16,
+      "p99": 3.27,
+      "stdDev": 0.29
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8.9,
+      "max": 10.4,
+      "mean": 9.68,
+      "median": 9.7,
+      "p95": 10.3,
+      "p99": 10.37,
+      "stdDev": 0.43
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 11.4,
+      "max": 13.2,
+      "mean": 12.33,
+      "median": 12.45,
+      "p95": 13,
+      "p99": 13.14,
+      "stdDev": 0.47
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 4.76,
+      "max": 4.83,
+      "mean": 4.79,
+      "median": 4.79,
+      "p95": 4.82,
+      "p99": 4.83,
+      "stdDev": 0.02
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 50,
+    "faultRate": 0.2,
+    "variant": "boundary",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 94.4,
+      "max": 108.2,
+      "mean": 97.9,
+      "median": 97.05,
+      "p95": 106.85,
+      "p99": 108.08,
+      "stdDev": 3.35
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 94.4,
+      "max": 108.2,
+      "mean": 97.9,
+      "median": 97.05,
+      "p95": 106.85,
+      "p99": 108.08,
+      "stdDev": 3.35
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 5.86,
+      "max": 6.06,
+      "mean": 5.97,
+      "median": 5.98,
+      "p95": 6.03,
+      "p99": 6.05,
+      "stdDev": 0.04
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 50,
+    "faultRate": 0.2,
+    "variant": "full",
+    "parseMs": {
+      "count": 30,
+      "min": 1.7,
+      "max": 3.4,
+      "mean": 2.28,
+      "median": 2.25,
+      "p95": 2.76,
+      "p99": 3.23,
+      "stdDev": 0.33
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 94.1,
+      "max": 113.7,
+      "mean": 98.85,
+      "median": 97.45,
+      "p95": 109.25,
+      "p99": 113.47,
+      "stdDev": 4.71
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 96.5,
+      "max": 117.1,
+      "mean": 101.13,
+      "median": 99.5,
+      "p95": 111.66,
+      "p99": 116.61,
+      "stdDev": 4.86
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 8.02,
+      "max": 8.19,
+      "mean": 8.11,
+      "median": 8.12,
+      "p95": 8.18,
+      "p99": 8.19,
+      "stdDev": 0.04
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 500,
+    "faultRate": 0,
+    "variant": "baseline",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 9.6,
+      "max": 38.8,
+      "mean": 33.37,
+      "median": 34.65,
+      "p95": 37.54,
+      "p99": 38.8,
+      "stdDev": 6.38
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 9.6,
+      "max": 38.8,
+      "mean": 33.37,
+      "median": 34.65,
+      "p95": 37.54,
+      "p99": 38.8,
+      "stdDev": 6.38
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 3.66,
+      "max": 3.7,
+      "mean": 3.68,
+      "median": 3.68,
+      "p95": 3.7,
+      "p99": 3.7,
+      "stdDev": 0.01
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 500,
+    "faultRate": 0,
+    "variant": "zod",
+    "parseMs": {
+      "count": 30,
+      "min": 26.9,
+      "max": 32.7,
+      "mean": 28.39,
+      "median": 28.15,
+      "p95": 30.46,
+      "p99": 32.21,
+      "stdDev": 1.2
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 32.1,
+      "max": 35.9,
+      "mean": 33.11,
+      "median": 32.9,
+      "p95": 34.26,
+      "p99": 35.44,
+      "stdDev": 0.84
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 59.6,
+      "max": 67,
+      "mean": 61.5,
+      "median": 61,
+      "p95": 64.66,
+      "p99": 66.48,
+      "stdDev": 1.63
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 5.75,
+      "max": 8.12,
+      "mean": 6.02,
+      "median": 5.79,
+      "p95": 8.08,
+      "p99": 8.11,
+      "stdDev": 0.69
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 500,
+    "faultRate": 0,
+    "variant": "boundary",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 11.7,
+      "max": 38.4,
+      "mean": 35.9,
+      "median": 36.8,
+      "p95": 37.77,
+      "p99": 38.25,
+      "stdDev": 4.54
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 11.7,
+      "max": 38.4,
+      "mean": 35.9,
+      "median": 36.8,
+      "p95": 37.77,
+      "p99": 38.25,
+      "stdDev": 4.54
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 4.03,
+      "max": 4.07,
+      "mean": 4.05,
+      "median": 4.05,
+      "p95": 4.07,
+      "p99": 4.07,
+      "stdDev": 0.01
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 500,
+    "faultRate": 0,
+    "variant": "full",
+    "parseMs": {
+      "count": 30,
+      "min": 27.1,
+      "max": 32.6,
+      "mean": 28.5,
+      "median": 28.4,
+      "p95": 30.2,
+      "p99": 31.9,
+      "stdDev": 1.06
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 33.8,
+      "max": 36.3,
+      "mean": 34.94,
+      "median": 34.85,
+      "p95": 36.07,
+      "p99": 36.27,
+      "stdDev": 0.61
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 61.9,
+      "max": 68.5,
+      "mean": 63.44,
+      "median": 63.05,
+      "p95": 66.28,
+      "p99": 67.92,
+      "stdDev": 1.43
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 6.03,
+      "max": 8.42,
+      "mean": 6.15,
+      "median": 6.06,
+      "p95": 6.25,
+      "p99": 7.83,
+      "stdDev": 0.43
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 500,
+    "faultRate": 0.05,
+    "variant": "baseline",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8.1,
+      "max": 10.7,
+      "mean": 9.09,
+      "median": 8.85,
+      "p95": 10.66,
+      "p99": 10.7,
+      "stdDev": 0.76
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 8.1,
+      "max": 10.7,
+      "mean": 9.09,
+      "median": 8.85,
+      "p95": 10.66,
+      "p99": 10.7,
+      "stdDev": 0.76
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 3.61,
+      "max": 4.91,
+      "mean": 3.68,
+      "median": 3.64,
+      "p95": 3.66,
+      "p99": 4.55,
+      "stdDev": 0.23
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 500,
+    "faultRate": 0.05,
+    "variant": "zod",
+    "parseMs": {
+      "count": 30,
+      "min": 17,
+      "max": 21.7,
+      "mean": 18.04,
+      "median": 17.8,
+      "p95": 19.41,
+      "p99": 21.21,
+      "stdDev": 0.9
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8.7,
+      "max": 11.4,
+      "mean": 9.44,
+      "median": 9.4,
+      "p95": 10.1,
+      "p99": 11.02,
+      "stdDev": 0.55
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 26.3,
+      "max": 31.8,
+      "mean": 27.48,
+      "median": 27.25,
+      "p95": 30,
+      "p99": 31.68,
+      "stdDev": 1.24
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 9.88,
+      "max": 10.02,
+      "mean": 9.95,
+      "median": 9.95,
+      "p95": 10.01,
+      "p99": 10.02,
+      "stdDev": 0.04
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 500,
+    "faultRate": 0.05,
+    "variant": "boundary",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 208.4,
+      "max": 222,
+      "mean": 213.53,
+      "median": 212.85,
+      "p95": 219.76,
+      "p99": 221.51,
+      "stdDev": 3.35
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 208.4,
+      "max": 222,
+      "mean": 213.53,
+      "median": 212.85,
+      "p95": 219.76,
+      "p99": 221.51,
+      "stdDev": 3.35
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 9.92,
+      "max": 10.29,
+      "mean": 9.98,
+      "median": 9.97,
+      "p95": 10.04,
+      "p99": 10.22,
+      "stdDev": 0.06
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 500,
+    "faultRate": 0.05,
+    "variant": "full",
+    "parseMs": {
+      "count": 30,
+      "min": 16.4,
+      "max": 19.1,
+      "mean": 17.37,
+      "median": 17.3,
+      "p95": 18.1,
+      "p99": 18.81,
+      "stdDev": 0.53
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 209.5,
+      "max": 227,
+      "mean": 213.69,
+      "median": 212.75,
+      "p95": 217.05,
+      "p99": 224.25,
+      "stdDev": 3.17
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 227.4,
+      "max": 245.1,
+      "mean": 231.06,
+      "median": 230.3,
+      "p95": 235.34,
+      "p99": 242.64,
+      "stdDev": 3.41
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 14.87,
+      "max": 15.13,
+      "mean": 15.01,
+      "median": 15.01,
+      "p95": 15.11,
+      "p99": 15.12,
+      "stdDev": 0.06
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 500,
+    "faultRate": 0.2,
+    "variant": "baseline",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8.1,
+      "max": 10,
+      "mean": 8.75,
+      "median": 8.6,
+      "p95": 9.81,
+      "p99": 9.97,
+      "stdDev": 0.47
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 8.1,
+      "max": 10,
+      "mean": 8.75,
+      "median": 8.6,
+      "p95": 9.81,
+      "p99": 9.97,
+      "stdDev": 0.47
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 3.61,
+      "max": 4.94,
+      "mean": 3.86,
+      "median": 3.64,
+      "p95": 4.92,
+      "p99": 4.93,
+      "stdDev": 0.47
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 500,
+    "faultRate": 0.2,
+    "variant": "zod",
+    "parseMs": {
+      "count": 30,
+      "min": 17.1,
+      "max": 19.3,
+      "mean": 17.86,
+      "median": 17.8,
+      "p95": 18.72,
+      "p99": 19.18,
+      "stdDev": 0.51
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8.3,
+      "max": 10.4,
+      "mean": 9.37,
+      "median": 9.4,
+      "p95": 10.36,
+      "p99": 10.4,
+      "stdDev": 0.64
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 25.9,
+      "max": 29.4,
+      "mean": 27.23,
+      "median": 27.15,
+      "p95": 29.03,
+      "p99": 29.37,
+      "stdDev": 0.86
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 9.85,
+      "max": 10,
+      "mean": 9.93,
+      "median": 9.93,
+      "p95": 9.99,
+      "p99": 10,
+      "stdDev": 0.04
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 500,
+    "faultRate": 0.2,
+    "variant": "boundary",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 676.1,
+      "max": 720.4,
+      "mean": 688.39,
+      "median": 686.35,
+      "p95": 700.66,
+      "p99": 714.95,
+      "stdDev": 8.25
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 676.1,
+      "max": 720.4,
+      "mean": 688.39,
+      "median": 686.35,
+      "p95": 700.66,
+      "p99": 714.95,
+      "stdDev": 8.25
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 33.57,
+      "max": 34.01,
+      "mean": 33.83,
+      "median": 33.84,
+      "p95": 33.96,
+      "p99": 34,
+      "stdDev": 0.11
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 500,
+    "faultRate": 0.2,
+    "variant": "full",
+    "parseMs": {
+      "count": 30,
+      "min": 16.4,
+      "max": 20.1,
+      "mean": 17.69,
+      "median": 17.5,
+      "p95": 19.6,
+      "p99": 20.07,
+      "stdDev": 0.88
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 686.7,
+      "max": 776.2,
+      "mean": 715.03,
+      "median": 715.6,
+      "p95": 750.15,
+      "p99": 770.98,
+      "stdDev": 20.29
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 703.9,
+      "max": 796.2,
+      "mean": 732.72,
+      "median": 732.8,
+      "p95": 768.19,
+      "p99": 790.26,
+      "stdDev": 20.7
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 47.02,
+      "max": 47.49,
+      "mean": 47.23,
+      "median": 47.2,
+      "p95": 47.43,
+      "p99": 47.48,
+      "stdDev": 0.11
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 2000,
+    "faultRate": 0,
+    "variant": "baseline",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 56.6,
+      "max": 64.4,
+      "mean": 59.2,
+      "median": 59.05,
+      "p95": 62.33,
+      "p99": 64.02,
+      "stdDev": 1.57
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 56.6,
+      "max": 64.4,
+      "mean": 59.2,
+      "median": 59.05,
+      "p95": 62.33,
+      "p99": 64.02,
+      "stdDev": 1.57
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 5.08,
+      "max": 5.13,
+      "mean": 5.1,
+      "median": 5.1,
+      "p95": 5.12,
+      "p99": 5.13,
+      "stdDev": 0.01
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 2000,
+    "faultRate": 0,
+    "variant": "zod",
+    "parseMs": {
+      "count": 30,
+      "min": 69.7,
+      "max": 77,
+      "mean": 72.46,
+      "median": 72.4,
+      "p95": 75.66,
+      "p99": 76.77,
+      "stdDev": 1.63
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 55.6,
+      "max": 61,
+      "mean": 58.7,
+      "median": 58.85,
+      "p95": 60.76,
+      "p99": 60.94,
+      "stdDev": 1.21
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 126.3,
+      "max": 137.2,
+      "mean": 131.16,
+      "median": 131.25,
+      "p95": 135.06,
+      "p99": 136.74,
+      "stdDev": 2.38
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 12.96,
+      "max": 13.11,
+      "mean": 13.02,
+      "median": 13.02,
+      "p95": 13.1,
+      "p99": 13.11,
+      "stdDev": 0.04
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 2000,
+    "faultRate": 0,
+    "variant": "boundary",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 62.7,
+      "max": 66.5,
+      "mean": 64.17,
+      "median": 64.2,
+      "p95": 65.75,
+      "p99": 66.41,
+      "stdDev": 0.83
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 62.7,
+      "max": 66.5,
+      "mean": 64.17,
+      "median": 64.2,
+      "p95": 65.75,
+      "p99": 66.41,
+      "stdDev": 0.83
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 6.26,
+      "max": 6.32,
+      "mean": 6.29,
+      "median": 6.28,
+      "p95": 6.31,
+      "p99": 6.32,
+      "stdDev": 0.02
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 2000,
+    "faultRate": 0,
+    "variant": "full",
+    "parseMs": {
+      "count": 30,
+      "min": 70.6,
+      "max": 81.8,
+      "mean": 73.81,
+      "median": 73.15,
+      "p95": 79.36,
+      "p99": 81.39,
+      "stdDev": 2.57
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 61.2,
+      "max": 68.2,
+      "mean": 63.83,
+      "median": 63.25,
+      "p95": 67.07,
+      "p99": 67.94,
+      "stdDev": 1.88
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 133.3,
+      "max": 148.4,
+      "mean": 137.63,
+      "median": 136.9,
+      "p95": 145.16,
+      "p99": 147.88,
+      "stdDev": 3.83
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 14.5,
+      "max": 14.61,
+      "mean": 14.55,
+      "median": 14.55,
+      "p95": 14.61,
+      "p99": 14.61,
+      "stdDev": 0.03
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 2000,
+    "faultRate": 0.05,
+    "variant": "baseline",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8.7,
+      "max": 10.9,
+      "mean": 9.63,
+      "median": 9.6,
+      "p95": 10.67,
+      "p99": 10.87,
+      "stdDev": 0.52
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 8.7,
+      "max": 10.9,
+      "mean": 9.63,
+      "median": 9.6,
+      "p95": 10.67,
+      "p99": 10.87,
+      "stdDev": 0.52
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 4.93,
+      "max": 5.02,
+      "mean": 4.97,
+      "median": 4.97,
+      "p95": 5.01,
+      "p99": 5.02,
+      "stdDev": 0.02
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 2000,
+    "faultRate": 0.05,
+    "variant": "zod",
+    "parseMs": {
+      "count": 30,
+      "min": 54.7,
+      "max": 62,
+      "mean": 57.18,
+      "median": 56.5,
+      "p95": 61.11,
+      "p99": 61.91,
+      "stdDev": 1.91
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8.8,
+      "max": 11.1,
+      "mean": 9.91,
+      "median": 9.8,
+      "p95": 11,
+      "p99": 11.07,
+      "stdDev": 0.6
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 63.8,
+      "max": 73.1,
+      "mean": 67.09,
+      "median": 66.5,
+      "p95": 71.73,
+      "p99": 72.93,
+      "stdDev": 2.24
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 24.33,
+      "max": 24.5,
+      "mean": 24.4,
+      "median": 24.4,
+      "p95": 24.47,
+      "p99": 24.49,
+      "stdDev": 0.05
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 2000,
+    "faultRate": 0.05,
+    "variant": "boundary",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 724.9,
+      "max": 771.9,
+      "mean": 737.61,
+      "median": 735,
+      "p95": 760.83,
+      "p99": 770.6,
+      "stdDev": 10.69
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 724.9,
+      "max": 771.9,
+      "mean": 737.61,
+      "median": 735,
+      "p95": 760.83,
+      "p99": 770.6,
+      "stdDev": 10.69
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 45.33,
+      "max": 45.87,
+      "mean": 45.57,
+      "median": 45.56,
+      "p95": 45.81,
+      "p99": 45.87,
+      "stdDev": 0.13
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 2000,
+    "faultRate": 0.05,
+    "variant": "full",
+    "parseMs": {
+      "count": 30,
+      "min": 55.3,
+      "max": 60.8,
+      "mean": 57.69,
+      "median": 57.55,
+      "p95": 60.61,
+      "p99": 60.77,
+      "stdDev": 1.51
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 718.9,
+      "max": 787.8,
+      "mean": 740.83,
+      "median": 735.3,
+      "p95": 778.73,
+      "p99": 786.15,
+      "stdDev": 18.43
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 774.8,
+      "max": 845.8,
+      "mean": 798.52,
+      "median": 792.6,
+      "p95": 837.83,
+      "p99": 844.87,
+      "stdDev": 19.32
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 44.6,
+      "max": 69.33,
+      "mean": 50.41,
+      "median": 44.7,
+      "p95": 69.23,
+      "p99": 69.3,
+      "stdDev": 10.38
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 2000,
+    "faultRate": 0.2,
+    "variant": "baseline",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8.8,
+      "max": 11,
+      "mean": 9.79,
+      "median": 9.85,
+      "p95": 10.56,
+      "p99": 10.88,
+      "stdDev": 0.53
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 8.8,
+      "max": 11,
+      "mean": 9.79,
+      "median": 9.85,
+      "p95": 10.56,
+      "p99": 10.88,
+      "stdDev": 0.53
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 4.91,
+      "max": 5,
+      "mean": 4.96,
+      "median": 4.96,
+      "p95": 4.99,
+      "p99": 5,
+      "stdDev": 0.02
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 2000,
+    "faultRate": 0.2,
+    "variant": "zod",
+    "parseMs": {
+      "count": 30,
+      "min": 55.1,
+      "max": 67.5,
+      "mean": 58.59,
+      "median": 58,
+      "p95": 64.64,
+      "p99": 67.04,
+      "stdDev": 2.78
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 8.7,
+      "max": 14,
+      "mean": 10.27,
+      "median": 10.05,
+      "p95": 12.53,
+      "p99": 13.8,
+      "stdDev": 1.12
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 64.9,
+      "max": 80.8,
+      "mean": 68.86,
+      "median": 67.9,
+      "p95": 77.56,
+      "p99": 80.54,
+      "stdDev": 3.74
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 24.29,
+      "max": 24.54,
+      "mean": 24.4,
+      "median": 24.4,
+      "p95": 24.47,
+      "p99": 24.52,
+      "stdDev": 0.05
+    },
+    "survivalRatePct": 0
+  },
+  {
+    "size": 2000,
+    "faultRate": 0.2,
+    "variant": "boundary",
+    "parseMs": {
+      "count": 30,
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "median": 0,
+      "p95": 0,
+      "p99": 0,
+      "stdDev": 0
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 2715.4,
+      "max": 3237,
+      "mean": 2842.28,
+      "median": 2802.45,
+      "p95": 3132.46,
+      "p99": 3211.13,
+      "stdDev": 126.97
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 2715.4,
+      "max": 3237,
+      "mean": 2842.28,
+      "median": 2802.45,
+      "p95": 3132.46,
+      "p99": 3211.13,
+      "stdDev": 126.97
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 91.09,
+      "max": 91.8,
+      "mean": 91.43,
+      "median": 91.46,
+      "p95": 91.73,
+      "p99": 91.79,
+      "stdDev": 0.17
+    },
+    "survivalRatePct": 100
+  },
+  {
+    "size": 2000,
+    "faultRate": 0.2,
+    "variant": "full",
+    "parseMs": {
+      "count": 30,
+      "min": 47,
+      "max": 55.6,
+      "mean": 49.51,
+      "median": 48.75,
+      "p95": 53.77,
+      "p99": 55.11,
+      "stdDev": 2.12
+    },
+    "mountMs": {
+      "count": 30,
+      "min": 2703.9,
+      "max": 3483.5,
+      "mean": 2772.04,
+      "median": 2741.9,
+      "p95": 2849.14,
+      "p99": 3315.82,
+      "stdDev": 136.82
+    },
+    "totalMs": {
+      "count": 30,
+      "min": 2752.9,
+      "max": 3537.4,
+      "mean": 2821.55,
+      "median": 2791.7,
+      "p95": 2902.26,
+      "p99": 3370.22,
+      "stdDev": 137.97
+    },
+    "heapMB": {
+      "count": 30,
+      "min": 88.32,
+      "max": 111.95,
+      "mean": 93.84,
+      "median": 88.4,
+      "p95": 111.79,
+      "p99": 111.92,
+      "stdDev": 9.87
+    },
+    "survivalRatePct": 100
+  }
+]
