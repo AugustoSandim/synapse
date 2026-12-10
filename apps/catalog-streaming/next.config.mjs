@@ -4,6 +4,7 @@ const nextConfig = {
     "@synapse/design-tokens",
     "@synapse/sdui-engine",
     "@synapse/ui-core",
+    "@synapse/bench-sdui",
   ],
 };
 

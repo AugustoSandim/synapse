@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "exports": {
+    "./generator": "./generator.ts"
+  },
+  "typesVersions": {
+    "*": {
+      "generator": ["./generator.ts"]
+    }
+  },
   "scripts": {
     "bench": "tsx run.ts",
     "test:gen": "tsx -e \"import { generateSDUITree } from './generator.ts'; console.log(generateSDUITree({ targetNodes: 50, faultRate: 0.05 }).meta)\""
