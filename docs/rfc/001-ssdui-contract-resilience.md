@@ -1,7 +1,7 @@
 # RFC-001: Runtime Contract Validation and Fault Isolation in Server-Driven UI (SDUI)
 
 - **RFC ID:** RFC-001
-- **Status:** Accepted _(Benchmark Pending)_
+- **Status:** Accepted _(REQ-07 benchmark failed on committed run — ADR/budget revisit)_
 - **Author:** Augusto Sandim
 - **Date:** 2026-12-05
 - **Scope:** `@synapse/sdui-engine`, `@synapse/ui-core`, `apps/catalog-streaming`

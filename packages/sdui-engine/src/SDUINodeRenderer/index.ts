@@ -1,1 +1,1 @@
-export { SDUINodeRenderer } from "./SDUIRenderer";
+export { NodeErrorBoundary, SDUINodeRenderer } from "./SDUIRenderer";
