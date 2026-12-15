@@ -59,20 +59,16 @@ export function generateSDUITree(options: {
   // Conta 1 para o nó root
   nodeCounter += 1;
 
-  // Distribui os nós restantes entre seções
-  const remainingForSectionsAndLeaves = targetNodes - 1;
-  const nodesPerSection = Math.floor(
-    remainingForSectionsAndLeaves / sectionCount,
-  );
+  const remainingLeaves = targetNodes - 1 - sectionCount;
+  const baseLeaves = Math.floor(remainingLeaves / sectionCount);
+  const extraLeaves = remainingLeaves % sectionCount;
 
   for (let s = 0; s < sectionCount; s++) {
     nodeCounter += 1;
-    const leavesInThisSection = Math.max(1, nodesPerSection - 1);
+    const leavesInThisSection = baseLeaves + (s < extraLeaves ? 1 : 0);
     const children: BenchSDUINode[] = [];
 
     for (let l = 0; l < leavesInThisSection; l++) {
-      if (nodeCounter >= targetNodes) break;
-
       nodeCounter += 1;
       const shouldCrash = faultRate > 0 && rand() < faultRate;
       if (shouldCrash) faultyNodes += 1;
@@ -118,6 +114,12 @@ export function generateSDUITree(options: {
     },
     children: sections,
   };
+
+  if (nodeCounter !== targetNodes) {
+    throw new Error(
+      `generateSDUITree: expected ${targetNodes} nodes, got ${nodeCounter}`,
+    );
+  }
 
   return {
     screen: {

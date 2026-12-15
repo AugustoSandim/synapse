@@ -15,15 +15,14 @@ export const mockScreenPayload = {
         props: {
           title: "Grand Final World Esports 2026",
           badge: "LIVE IN 4K",
-          actionUrl: "#watch",
-          actionLabel: "Watch Now",
+          action: { url: "#watch", label: "Watch Now" },
         },
       },
       {
         id: "carousel-trending",
         type: "MediaCarousel",
         props: {
-          headline: "Em Alta na Synapse",
+          headline: "Trending on Synapse",
           items: [
             { id: "1", title: "Cyber City: Protocol", duration: "45m" },
             { id: "2", title: "Deep Dive: WebAssembly", duration: "1h 10m" },

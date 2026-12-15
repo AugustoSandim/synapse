@@ -36,9 +36,8 @@ describe("VirtualDataGrid Performance & DOM Recycling", () => {
     // All active rows in the DOM (excluding header)
     const domRows = screen.getAllByRole("row").slice(1);
 
-    // Expected visible window: ~10 rows + (5 overscan above + 5 below) = max ~20 nodes
-    expect(domRows.length).toBeLessThanOrEqual(25);
-    expect(domRows.length).toBeGreaterThan(0);
+    // scrollTop=0: visibleCount=10, start=0, end=min(10000, 0+10+5)=15 data rows
+    expect(domRows.length).toBe(15);
 
     // The first visible item should be present
     expect(screen.getByText("sess-0")).toBeDefined();

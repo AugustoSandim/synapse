@@ -25,13 +25,12 @@ export function VirtualDataGrid<T>({
       className={styles.viewport}
       style={{ height }}
       onScroll={onScroll}
-      role="grid"
+      role="table"
       aria-label={ariaLabel}
-      aria-rowcount={data.length}
-      tabIndex={0}
+      aria-rowcount={data.length + 1}
     >
       {/* Cabeçalho Fixo */}
-      <div className={styles.header} role="row">
+      <div className={styles.header} role="row" aria-rowindex={1}>
         {columns.map((col) => (
           <div
             key={col.key}
@@ -48,14 +47,14 @@ export function VirtualDataGrid<T>({
       <div className={styles.scrollPhantom} style={{ height: totalHeight }}>
         {virtualItems.map((virtualItem) => {
           const item = data[virtualItem.index];
-          if (!item) return null;
+          if (item == null) return null;
 
           return (
             <div
               key={virtualItem.index}
               className={styles.row}
               role="row"
-              aria-rowindex={virtualItem.index + 1}
+              aria-rowindex={virtualItem.index + 2}
               style={{
                 height: rowHeight,
                 transform: `translateY(${virtualItem.offsetTop}px)`,
@@ -66,7 +65,7 @@ export function VirtualDataGrid<T>({
                   key={col.key}
                   className={styles.cell}
                   style={{ width: col.width, minWidth: col.width }}
-                  role="gridcell"
+                  role="cell"
                 >
                   {col.render
                     ? col.render(item, virtualItem.index)

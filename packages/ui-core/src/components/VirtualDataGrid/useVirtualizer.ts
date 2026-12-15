@@ -13,7 +13,7 @@ export function useVirtualizer({
     setScrollTop(event.currentTarget.scrollTop);
   }, []);
 
-  const totalHeight = totalCount + itemHeight;
+  const totalHeight = totalCount * itemHeight;
 
   const { virtualItems, startIndex, endIndex } = useMemo(() => {
     const rawStartIndex = Math.floor(scrollTop / itemHeight);

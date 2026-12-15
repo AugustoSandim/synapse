@@ -6,7 +6,6 @@
     "dev": "next dev --port 3000",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -15,14 +14,14 @@
     "@synapse/ui-core": "workspace:*",
     "next": "^15.0.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "@synapse/bench-sdui": "workspace:*"
   },
   "devDependencies": {
     "@synapse/tsconfig": "workspace:*",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "typescript": "^5.6.0",
-    "@synapse/bench-sdui": "workspace:*"
+    "typescript": "^5.6.0"
   }
 }

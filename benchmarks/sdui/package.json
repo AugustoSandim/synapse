@@ -13,6 +13,8 @@
   },
   "scripts": {
     "bench": "tsx run.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "postprocess-results": "tsx postprocess-results.ts",
     "test:gen": "tsx -e \"import { generateSDUITree } from './generator.ts'; console.log(generateSDUITree({ targetNodes: 50, faultRate: 0.05 }).meta)\""
   },
   "devDependencies": {

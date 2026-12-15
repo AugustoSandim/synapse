@@ -7,7 +7,13 @@ import {
   type BenchSDUINode,
 } from "@synapse/bench-sdui/generator";
 import { NodeErrorBoundary, SDUIScreenSchema } from "@synapse/sdui-engine";
-import React, { Component, useEffect, useMemo, useRef } from "react";
+import React, {
+  Component,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+} from "react";
 
 export type BenchVariant = "baseline" | "zod" | "boundary" | "full";
 
@@ -43,7 +49,7 @@ function BenchNodeView({
   children?: React.ReactNode;
 }) {
   if (node.props.simulateCrash === true) {
-    throw new Error(`Simuleted render crash at ${node.id}`);
+    throw new Error(`Simulated render crash at ${node.id}`);
   }
 
   return (
@@ -139,7 +145,12 @@ export function BenchmarkRunner({
   const parseMs = useMemo(() => {
     if (!useZod) return 0;
     const t0 = performance.now();
-    SDUIScreenSchema.safeParse(dataset.screen);
+    const payload = {
+      screen: dataset.screen.screenId,
+      version: dataset.screen.version,
+      root: dataset.screen.root,
+    };
+    SDUIScreenSchema.safeParse(payload);
     return performance.now() - t0;
   }, [dataset.screen, useZod]);
 
@@ -176,7 +187,7 @@ export function BenchmarkRunner({
     };
   };
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!crashedRef.current) {
       publishMetrics(false);
     }

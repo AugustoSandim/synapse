@@ -2,9 +2,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { chromium } from "playwright";
 import type { DatasetSize, FaultRate } from "./generator.ts";
-import { computeStats, type SummaryStats } from "./stats.ts";
-
-type BenchVariant = "baseline" | "zod" | "boundary" | "full";
+import {
+  buildMarkdownReport,
+  collectGoNoGoFailures,
+  enrichScenarioSummaries,
+  type BenchVariant,
+  type ScenarioSummary,
+} from "./report.ts";
+import { computeStats } from "./stats.ts";
 
 interface BenchResultPayload {
   variant: BenchVariant;
@@ -25,17 +30,6 @@ declare global {
   }
 }
 
-interface ScenarioSummary {
-  size: DatasetSize;
-  faultRate: FaultRate;
-  variant: BenchVariant;
-  parseMs: SummaryStats;
-  mountMs: SummaryStats;
-  totalMs: SummaryStats;
-  heapMB: SummaryStats;
-  survivalRatePct: number;
-}
-
 const BASE_URL = process.env.BENCH_URL ?? "http://localhost:3000/benchmark";
 const WARMUP_RUNS = Number(process.env.BENCH_WARMUP ?? 5);
 const MEASURED_RUNS = Number(process.env.BENCH_RUNS ?? 30);
@@ -44,6 +38,20 @@ const CPU_THROTTLE_RATE = Number(process.env.BENCH_THROTTLE ?? 4);
 const SIZES: DatasetSize[] = [50, 500, 2000];
 const FAULT_RATES: FaultRate[] = [0, 0.05, 0.2];
 const VARIANTS: BenchVariant[] = ["baseline", "zod", "boundary", "full"];
+
+function assertPositiveFinite(envName: string, value: number): void {
+  if (!Number.isFinite(value) || value <= 0) {
+    throw new Error(
+      `Invalid ${envName}: expected a positive finite number, got ${value}`,
+    );
+  }
+}
+
+function validateBenchConfig(): void {
+  assertPositiveFinite("BENCH_RUNS (measured runs)", MEASURED_RUNS);
+  assertPositiveFinite("BENCH_WARMUP (warm-up runs)", WARMUP_RUNS);
+  assertPositiveFinite("BENCH_THROTTLE (CPU throttling rate)", CPU_THROTTLE_RATE);
+}
 
 async function runSingleIteration(
   url: string,
@@ -74,33 +82,22 @@ async function runSingleIteration(
   return { payload, heapMB };
 }
 
-function buildMarkdownReport(results: ScenarioSummary[]): string {
-  const lines: string[] = [
-    "# RFC-001 SDUI Benchmark Results",
-    "",
-    `- **Date:** ${new Date().toISOString()}`,
-    `- **CPU Throttling:** ${CPU_THROTTLE_RATE}x`,
-    `- **Runs per Scenario:** ${MEASURED_RUNS} (after ${WARMUP_RUNS} warm-ups)`,
-    "",
-    "| Size | Fault Rate | Variant | Parse Median (ms) | Mount Median (ms) | Total Median (ms) | Total p95 (ms) | Total p99 (ms) | Heap Median (MB) | Survival Rate |",
-    "| ---: | ---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
-  ];
-
-  for (const r of results) {
-    lines.push(
-      `| ${r.size} | ${r.faultRate * 100}% | \`${r.variant}\` | ${r.parseMs.median} | ${r.mountMs.median} | ${r.totalMs.median} | ${r.totalMs.p95} | ${r.totalMs.p99} | ${r.heapMB.median} | ${r.survivalRatePct}% |`,
-    );
-  }
-
-  return lines.join("\n") + "\n";
-}
-
 async function main() {
+  validateBenchConfig();
+
   console.log(
     `Starting Synapse SDUI Benchmark (${MEASURED_RUNS} runs + ${WARMUP_RUNS} warm-ups, ${CPU_THROTTLE_RATE}x CPU throttling)...`,
   );
 
-  const browser = await chromium.launch({ headless: true, channel: "chrome" });
+  const launchOptions: Parameters<typeof chromium.launch>[0] = {
+    headless: true,
+  };
+  const browserChannel = process.env.BENCH_BROWSER_CHANNEL;
+  if (browserChannel) {
+    launchOptions.channel = browserChannel;
+  }
+
+  const browser = await chromium.launch(launchOptions);
   const summaries: ScenarioSummary[] = [];
 
   try {
@@ -112,7 +109,6 @@ async function main() {
             `\n▶ Running size=${size} | fault=${faultRate * 100}% | variant=${variant}`,
           );
 
-          // Warm-ups (descartados)
           for (let w = 0; w < WARMUP_RUNS; w++) {
             await runSingleIteration(url, browser);
           }
@@ -154,19 +150,38 @@ async function main() {
     await browser.close();
   }
 
+  const enriched = enrichScenarioSummaries(summaries);
+  const failures = collectGoNoGoFailures(enriched);
+
   const outDir = join(process.cwd(), "results");
   mkdirSync(outDir, { recursive: true });
 
+  const reportMeta = {
+    measuredRuns: MEASURED_RUNS,
+    warmupRuns: WARMUP_RUNS,
+    cpuThrottleRate: CPU_THROTTLE_RATE,
+  };
+
   writeFileSync(
     join(outDir, "sdui-benchmark.json"),
-    JSON.stringify(summaries, null, 2),
+    JSON.stringify(enriched, null, 2),
   );
   writeFileSync(
     join(outDir, "sdui-benchmark.md"),
-    buildMarkdownReport(summaries),
+    buildMarkdownReport(enriched, reportMeta),
   );
 
   console.log(`\nDone! Reports saved to benchmarks/sdui/results/`);
+
+  if (failures.length > 0) {
+    console.error("\nREQ-07 GO/NO-GO: FAILED");
+    for (const f of failures) {
+      console.error(
+        `  - size=${f.size} fault=0% variant=full: ${f.budget!.reasons.join("; ")}`,
+      );
+    }
+    process.exitCode = 1;
+  }
 }
 
 main().catch((err) => {
